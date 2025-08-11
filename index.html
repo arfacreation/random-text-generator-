@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎙️ Randomly Speaking ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+    <style>
+     
+ body {
+  font-family: 'Fira Code', monospace;
+}
+
+h1{
+   
+  background: linear-gradient(135deg, #b31257, #6a0f49);
+  color: white;
+  padding: 20px 40px;
+  text-align: center;
+  font-size: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-transform: uppercase;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 1px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+h1:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(106, 15, 73, 0.5);
+}
+
+
+h2{
+    width: 50%;
+    margin: auto;
+background: linear-gradient(to left, #610641 , #e42b8b,  #390539);
+color: white;
+padding: 4%;
+line-height: 50px;
+border-radius: 50pt;
+}
+#gen {
+  background: linear-gradient(135deg, #b31257, #6a0f49);
+  color: #fff;
+  border: none;
+  padding: 30px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+ left: 40%;
+ position: relative;
+ margin-bottom: 5%;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(179, 18, 87, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#gen:hover {
+  background: linear-gradient(135deg, #6a0f49, #b31257);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(106, 15, 73, 0.4);
+}
+
+#gen:active {
+  transform: scale(0.97);
+  box-shadow: 0 4px 10px rgba(106, 15, 73, 0.3);
+}
+.copy-instructions {
+  background: linear-gradient(135deg, #b31257, #6a0f49);
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  margin: 20px 0;
+  width: 15%;
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 10%;
+  left: 80%;
+  position: absolute;
+}
+.copy-instructions strong {
+  color: #ffd1dc;
+}
+
+    </style>
+</head>
+<body>
+
+
+<h1>Random  Text Generator</h1>
+
+<button id="gen" onclick="gen()">CLick Me To genrate Random Text</button>
+<h2 id="result"></h2>
+<p class="copy-instructions">
+  🫡 Select it all with <strong>Ctrl + A</strong> → Copy it with <strong>Ctrl + C</strong>. Manual grind, vintage style.
+</p>
+
+
+<script src="text.js"></script>
+
+
+</body>
+</html>
